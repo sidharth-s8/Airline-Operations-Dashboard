@@ -1,12 +1,12 @@
-# Airline-Operations-Dashboard
-Airline Operations Analysis using Power BI
-# ✈️ Airline Operations Analysis Dashboard
+# Airlines-Operations-Dashboard
+Airlines Operations Analysis using Power BI
+# ✈️ Airlines Operations Analysis Dashboard
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
-An interactive Power BI dashboard that analyzes **Indian airline operations (2025)**, covering flight performance, load factor, flight status and passenger cabin class data, to help operations teams monitor efficiency and spot performance gaps.
+An interactive Power BI dashboard that analyzes **Indian airlines operations (2025)**, covering flight performance, load factor, flight status and passenger cabin class data, to help operations teams monitor efficiency and spot performance gaps.
 
 📌 **LinkedIn Post:** [Paste your LinkedIn post URL here](PASTE_LINKEDIN_POST_URL)
 
